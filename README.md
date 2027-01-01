@@ -5,7 +5,7 @@ H1 Automation Glossary is an initiative by professionals working with [HackerOne
 
 ## What Are HackerOne Automations?
 
-HackerOne Automations allow you to automate common workflows and tasks in your security program. These JavaScript-based automations can help you:
+HackerOne Automations allow you to automate common workflows and tasks in your security program. These [JavaScript]-based automations can help you:
 
 - Automatically triage and process incoming reports
 - Standardize communications with hackers
@@ -20,9 +20,9 @@ HackerOne Automations allow you to automate common workflows and tasks in your s
 - Best practices and insights from the community
 - Contributions from practitioners to expand and improve automations
 
-## How to Use This Repository
+## How to Use This [Repository]
 
-Browse through the available automations in the repository. Each automation is contained in its own file with a descriptive name. The file starts with a comment block that explains what the automation does, for example:
+[Browse] through the available automations in the repository. Each automation is contained in its own file with a descriptive name. The file starts with a comment block that explains what the automation does, for example:
 
 ```javascript
 /**
