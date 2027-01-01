@@ -3,7 +3,7 @@
 
 H1 Automation Glossary is an initiative by professionals working with [HackerOne Automations](https://docs.hackerone.com/en/articles/9653527-automations-overview). This repository serves as a central place to share, refine, and collaborate on automation templates that enhance security workflows. Whether you’re looking for pre-built scripts or inspiration to optimize your own automations, this is the place to start.
 
-## What Are HackerOne Automations?
+## What Are [HackerOne-Global] Automations?
 
 HackerOne Automations allow you to automate common workflows and tasks in your security program. These [JavaScript]-based automations can help you:
 
